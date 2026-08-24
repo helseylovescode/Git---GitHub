@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <header>Git and GitHub</header>
+      <a class="nav-link" href="#introduction">Introduction</a>
+      <a class="nav-link" href="#initializing_a_repository">Initializing a Repository</a>
+      <a class="nav-link" href="#staging_and_committing">Staging and Committing</a>
+      <a class="nav-link" href="#branching_and_merging">Branching and Merging</a>
+      <a class="nav-link" href="#working_with_github">Working with GitHub</a>
+    </nav>
+    <main id="main-doc">
+      <section id="introduction" class="main-section">
+        <header>Introduction</header>
+        <p>Git is a free and open-source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.</p>
+        <p>GitHub is a cloud-based hosting service that lets developers store, manage, track, and collaborate on Git repositories from anywhere.</p>
+        <p>Together, these tools:</p>
+        <ul>
+          <li>Track source code history over time.</li>
+          <li>Enable seamless asynchronous team collaboration.</li>
+        </ul>
+        <p>To check if git is installed in your pc: <code>git --version</code></p>
+      </section>
+
+      <section id="initializing_a_repository" class="main-section">
+        <header>Initializing a Repository</header>
+        <p>To start tracking a new project with Git, navigate to your project directory in the terminal and run the initialization command <em>git init</em>. This is as shown below: <code>git init</code></p>
+        <p>This action creates a hidden sub-folder named .git that stores all necessary metadata and historical snapshots for the repository. It also sets up default configuration files.</p>
+      </section>
+
+      <section id="staging_and_committing" class="main-section">
+        <header>Staging and Committing</header>
+        <p>Before saving project changes permanently, you must add files to the staging area to prepare them for a commit.</p>
+        <p>Committing records your staged snapshots directly into the repository timeline along with a required message explaining your updates.</p>
+        <p>Staging: <code>git add .</code> Committing:
+        <code>git commit -m "Initial commit"</code></p>
+      </section>
+
+      <section id="branching_and_merging" class="main-section">
+        <header>Branching and Merging</header>
+        <p>Branches allow developers to create isolated environments for working on new features or bug fixes without interfering with the main code.</p>
+        <p>Once development and testing are finished on a feature branch, you merge those changes back into your primary branch.</p>
+        <p>To move on to the branch you want to work on: <code>git checkout -b feature-branch</code></p>  
+      </section>
+
+      <section id="working_with_github" class="main-section">
+        <header>Working with GitHub</header>
+        <p>You can link your local Git project to a remote repository hosted on GitHub to publish your project online. Pushing uploads your local commits to GitHub, allowing team members to review Pull Requests and pull the updated project locally.</p>
+        <p>Example code for a git push operation: <code>git push origin main</code></p>
+        <p>The benefits of working with GitHub are:</p>
+        <ul>
+          <li>Remote cloud repository backup.</li>
+          <li>Pull requests code reviews.</li>
+          <li>Built-in issue tracking.</li>
+        </ul>  
+      </section>
+    </main>
+  </body>
+</html>
